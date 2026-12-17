@@ -1,0 +1,70 @@
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.todo-card {
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  padding: 10px;
+}
+
+.filter-select {
+  width: 110px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.task-item.completed {
+  background-color: #d1e7dd;
+}
+
+.task-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-info h5 {
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.task-done {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 576px) {
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-actions {
+    width: 100%;
+  }
+
+  .app-container {
+    margin-top: 20px;
+  }
+}
+
